@@ -5,3 +5,5 @@ when downloaded, extract it.
 next run the file DisableSearchSuggestions.exe
 after press "Disable Search Box Suggestions"
 next reboot the computer and there will be no web search results.
+
+to download it, download it off the releases : https://github.com/KerPunk/DisableSearchSuggestion/releases/tag/DisableSearchSuggestion
